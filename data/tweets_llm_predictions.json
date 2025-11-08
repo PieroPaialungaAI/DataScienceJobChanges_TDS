@@ -1,0 +1,502 @@
+[
+  {
+    "index": 0,
+    "predicted_label": "love",
+    "interpretation": "Romantic admiration for someone’s smile bringing light and comfort."
+  },
+  {
+    "index": 1,
+    "predicted_label": "love",
+    "interpretation": "Affection deepens through tender attention to their small habits and laugh."
+  },
+  {
+    "index": 2,
+    "predicted_label": "love",
+    "interpretation": "Holding hands feels like home, signaling safety, closeness, and intimacy."
+  },
+  {
+    "index": 3,
+    "predicted_label": "love",
+    "interpretation": "Describes the person as a comforting presence, like a melody of love."
+  },
+  {
+    "index": 4,
+    "predicted_label": "love",
+    "interpretation": "Joy and fulfillment from seeing their name and valuing them deeply."
+  },
+  {
+    "index": 5,
+    "predicted_label": "love",
+    "interpretation": "Adoration of their smile and kindness, celebrating their genuine beauty."
+  },
+  {
+    "index": 6,
+    "predicted_label": "love",
+    "interpretation": "Cherishes their caring, listening presence that makes moments meaningful."
+  },
+  {
+    "index": 7,
+    "predicted_label": "love",
+    "interpretation": "Warmth and joy from their laughter likened to sunshine in the heart."
+  },
+  {
+    "index": 8,
+    "predicted_label": "love",
+    "interpretation": "Feeling safe, cherished, and meant to be when holding their hand."
+  },
+  {
+    "index": 9,
+    "predicted_label": "love",
+    "interpretation": "A shared glance conveys deep mutual affection beyond words."
+  },
+  {
+    "index": 10,
+    "predicted_label": "love",
+    "interpretation": "Expresses deep affection and gratitude, using warm imagery like sunrise and heartwarming light."
+  },
+  {
+    "index": 11,
+    "predicted_label": "love",
+    "interpretation": "Admiration and tenderness for someone's kindness that elevates everyday life."
+  },
+  {
+    "index": 12,
+    "predicted_label": "love",
+    "interpretation": "Joy and admiration at the other’s smile, described as pure beauty that brightens the day."
+  },
+  {
+    "index": 13,
+    "predicted_label": "love",
+    "interpretation": "Appreciates attentive listening and emotional intimacy, framed as magical and tender."
+  },
+  {
+    "index": 14,
+    "predicted_label": "love",
+    "interpretation": "Heartfelt warmth and cherishing language signal strong affectionate love."
+  },
+  {
+    "index": 15,
+    "predicted_label": "love",
+    "interpretation": "Romantic admiration of a smile that lights up moments, evoking awe and affection."
+  },
+  {
+    "index": 16,
+    "predicted_label": "love",
+    "interpretation": "Describes the person’s laugh as home and a melody to keep, indicating deep attachment."
+  },
+  {
+    "index": 17,
+    "predicted_label": "love",
+    "interpretation": "Affection and appreciation for someone who inspires and makes days memorable."
+  },
+  {
+    "index": 18,
+    "predicted_label": "love",
+    "interpretation": "Commitment and enduring choice of the other person, conveyed through intimate touch."
+  },
+  {
+    "index": 19,
+    "predicted_label": "love",
+    "interpretation": "Romantic inspiration and wonder at the other’s dreams, explicitly referencing love."
+  },
+  {
+    "index": 20,
+    "predicted_label": "anger",
+    "interpretation": "Frustration and irritation at repeated broken promises and being let down."
+  },
+  {
+    "index": 21,
+    "predicted_label": "anger",
+    "interpretation": "Overwhelmed and wanting to scream due to fake smiles and incessant chatter."
+  },
+  {
+    "index": 22,
+    "predicted_label": "anger",
+    "interpretation": "Explicit rage at people exploiting others to get ahead."
+  },
+  {
+    "index": 23,
+    "predicted_label": "anger",
+    "interpretation": "Intense frustration toward arrogant ignorance."
+  },
+  {
+    "index": 24,
+    "predicted_label": "anger",
+    "interpretation": "Threatening to ‘lose it’ over more excuses shows acute anger."
+  },
+  {
+    "index": 25,
+    "predicted_label": "hate",
+    "interpretation": "Strong personal aversion toward someone, described as a ‘bitter storm’ on seeing their face."
+  },
+  {
+    "index": 26,
+    "predicted_label": "disgust",
+    "interpretation": "Aversion to condescending behavior described as ‘toxic’ and unbearable."
+  },
+  {
+    "index": 27,
+    "predicted_label": "disgust",
+    "interpretation": "Imagery of ‘poison’ and ‘skin crawl’ signals revulsion at fake kindness."
+  },
+  {
+    "index": 28,
+    "predicted_label": "disgust",
+    "interpretation": "Dread and persistent irritation at the thought of encountering someone reflects avoidance and revulsion."
+  },
+  {
+    "index": 29,
+    "predicted_label": "anger",
+    "interpretation": "Lingering resentment and irritation from being hurt, wanting to forget the ‘sting.’"
+  },
+  {
+    "index": 30,
+    "predicted_label": "disgust",
+    "interpretation": "Describes people as a toxic, suffocating presence that contaminates spaces, expressing revulsion."
+  },
+  {
+    "index": 31,
+    "predicted_label": "anger",
+    "interpretation": "Focuses on betrayal and misery invading one’s peace, conveying frustration and resentment."
+  },
+  {
+    "index": 32,
+    "predicted_label": "anger",
+    "interpretation": "Targets hypocrisy and broken promises, expressing fury at being betrayed."
+  },
+  {
+    "index": 33,
+    "predicted_label": "anger",
+    "interpretation": "Explicitly calls it infuriating that kindness is exploited, signaling indignation."
+  },
+  {
+    "index": 34,
+    "predicted_label": "hate",
+    "interpretation": "Intense aversion to someone’s presence and a wish they would disappear indicates strong hate."
+  },
+  {
+    "index": 35,
+    "predicted_label": "anger",
+    "interpretation": "Speaks of unbearable irritation and a gut-punch feeling, reflecting seething anger."
+  },
+  {
+    "index": 36,
+    "predicted_label": "disgust",
+    "interpretation": "“Can’t stand” and the suffocating bitterness convey a sense of toxic revulsion."
+  },
+  {
+    "index": 37,
+    "predicted_label": "anger",
+    "interpretation": "Deception and hidden harm lead to a rejection of trust, showing anger at manipulation."
+  },
+  {
+    "index": 38,
+    "predicted_label": "anger",
+    "interpretation": "Blood boiling over lies and manipulation signals clear rage."
+  },
+  {
+    "index": 39,
+    "predicted_label": "disgust",
+    "interpretation": "Directly labels the behavior as disgusting and poisonous, expressing repulsion."
+  },
+  {
+    "index": 40,
+    "predicted_label": "anger",
+    "interpretation": "Frustrated demands and ultimatum (“do better or step aside”) show simmering anger."
+  },
+  {
+    "index": 41,
+    "predicted_label": "anger",
+    "interpretation": "Explicitly calls the situation “infuriating,” highlighting intense anger at disrespect and carelessness."
+  },
+  {
+    "index": 42,
+    "predicted_label": "disgust",
+    "interpretation": "“Nails on a chalkboard” and contempt for “stupidity” convey aversion and disgust."
+  },
+  {
+    "index": 43,
+    "predicted_label": "anger",
+    "interpretation": "“Boiling my blood” and rejecting excuses reflect strong anger."
+  },
+  {
+    "index": 44,
+    "predicted_label": "anger",
+    "interpretation": "“Enraging” and “insulting” reactions to laziness indicate anger."
+  },
+  {
+    "index": 45,
+    "predicted_label": "anger",
+    "interpretation": "Repetition fatigue and “driving me up the wall” show mounting anger at leadership."
+  },
+  {
+    "index": 46,
+    "predicted_label": "anger",
+    "interpretation": "Describes being “beyond infuriating,” signaling clear anger at willful ignorance."
+  },
+  {
+    "index": 47,
+    "predicted_label": "anger",
+    "interpretation": "Threat to “lose it” and defense of people’s time/trust show intense anger."
+  },
+  {
+    "index": 48,
+    "predicted_label": "disgust",
+    "interpretation": "“Smells worse than garbage” and “circus of incompetence” use disgust imagery."
+  },
+  {
+    "index": 49,
+    "predicted_label": "anger",
+    "interpretation": "“Sick of the endless runaround” and “slap some sense” convey exasperated anger."
+  },
+  {
+    "index": 50,
+    "predicted_label": "anger",
+    "interpretation": "Frustrated outrage at others not doing the right thing, capped with 'enough already.'"
+  },
+  {
+    "index": 51,
+    "predicted_label": "anger",
+    "interpretation": "Direct scolding over negligence and excuses shows intense frustration and blame."
+  },
+  {
+    "index": 52,
+    "predicted_label": "anger",
+    "interpretation": "Threatening to 'lose it' over empty promises signals boiling frustration."
+  },
+  {
+    "index": 53,
+    "predicted_label": "anger",
+    "interpretation": "Explicitly calls the situation 'infuriating' and condemns selfishness."
+  },
+  {
+    "index": 54,
+    "predicted_label": "disgust",
+    "interpretation": "Describes the behavior as 'sickening' and contemptible, prompting a harsh reality check."
+  },
+  {
+    "index": 55,
+    "predicted_label": "anger",
+    "interpretation": "Exasperation at repetition and being driven 'to the edge' reflects anger."
+  },
+  {
+    "index": 56,
+    "predicted_label": "anger",
+    "interpretation": "Rage at 'injustice' and wanting to scream shows outraged frustration."
+  },
+  {
+    "index": 57,
+    "predicted_label": "anger",
+    "interpretation": "Labels the behavior 'infuriating beyond words,' a clear marker of anger."
+  },
+  {
+    "index": 58,
+    "predicted_label": "disgust",
+    "interpretation": "‘Sick of’ half-baked fixes and disdain for sweeping issues under the rug signal disgust."
+  },
+  {
+    "index": 59,
+    "predicted_label": "anger",
+    "interpretation": "Impatient condemnation of 'excuses and sloppy work' with a forceful directive shows anger."
+  },
+  {
+    "index": 60,
+    "predicted_label": "disgust",
+    "interpretation": "Repulsion at a stale smell and piled-up mess, wanting to avoid touching it."
+  },
+  {
+    "index": 61,
+    "predicted_label": "disgust",
+    "interpretation": "Aversion to slimy texture and odd aftertaste, rejecting it strongly."
+  },
+  {
+    "index": 62,
+    "predicted_label": "disgust",
+    "interpretation": "Overwhelmed by a gross, gag-inducing scene that feels intolerable."
+  },
+  {
+    "index": 63,
+    "predicted_label": "disgust",
+    "interpretation": "Slimy film triggers skin-crawling revulsion and the need to look away."
+  },
+  {
+    "index": 64,
+    "predicted_label": "disgust",
+    "interpretation": "The sight causes stomach-turning nausea, unfit for consumption."
+  },
+  {
+    "index": 65,
+    "predicted_label": "disgust",
+    "interpretation": "Describes a decay-and-mold smell and an unbearable mess."
+  },
+  {
+    "index": 66,
+    "predicted_label": "disgust",
+    "interpretation": "Slimy, grimy details make the viewer’s skin crawl."
+  },
+  {
+    "index": 67,
+    "predicted_label": "disgust",
+    "interpretation": "Greasy, grimy visuals kill appetite and provoke sensory revulsion."
+  },
+  {
+    "index": 68,
+    "predicted_label": "disgust",
+    "interpretation": "Sticky residue and foul odor provoke strong aversion."
+  },
+  {
+    "index": 69,
+    "predicted_label": "disgust",
+    "interpretation": "Filth and neglect described as gag-inducing and reeking."
+  },
+  {
+    "index": 70,
+    "predicted_label": "disgust",
+    "interpretation": "Expresses visceral revulsion to a foul smell and rejects engagement."
+  },
+  {
+    "index": 71,
+    "predicted_label": "disgust",
+    "interpretation": "Compares the experience to soggy cardboard and being impossible to stomach, signaling revulsion."
+  },
+  {
+    "index": 72,
+    "predicted_label": "disgust",
+    "interpretation": "Describes neglect and decay that feel unsettling and repellent."
+  },
+  {
+    "index": 73,
+    "predicted_label": "disgust",
+    "interpretation": "Associates the mixed colors with rot and being off-putting, indicating disgust."
+  },
+  {
+    "index": 74,
+    "predicted_label": "disgust",
+    "interpretation": "Calls a scene nauseating like spoiled milk and wants to forget it."
+  },
+  {
+    "index": 75,
+    "predicted_label": "disgust",
+    "interpretation": "A stomach-turning smell likened to stale garbage in the sun."
+  },
+  {
+    "index": 76,
+    "predicted_label": "disgust",
+    "interpretation": "Reacting to a sticky, grimy mess with a desire to over-clean—clearly grossed out."
+  },
+  {
+    "index": 77,
+    "predicted_label": "disgust",
+    "interpretation": "Food described as oily and regret-tasting, hard to eat without wincing."
+  },
+  {
+    "index": 78,
+    "predicted_label": "anger",
+    "interpretation": "Moral outrage at reckless waste while others go hungry; a ‘slap in the face to decency.’"
+  },
+  {
+    "index": 79,
+    "predicted_label": "disgust",
+    "interpretation": "Greasy, crusted mess evokes backing away like from a botched experiment."
+  },
+  {
+    "index": 80,
+    "predicted_label": "envy",
+    "interpretation": "Yearning for others’ effortless success and luck signals envy."
+  },
+  {
+    "index": 81,
+    "predicted_label": "envy",
+    "interpretation": "Comparing self on the sidelines to others catching breaks, with ‘bitterness,’ shows envy."
+  },
+  {
+    "index": 82,
+    "predicted_label": "envy",
+    "interpretation": "Seeing others’ success sting and wishing for the same air reflects envy."
+  },
+  {
+    "index": 83,
+    "predicted_label": "envy",
+    "interpretation": "Trying to celebrate while wishing it were them reveals envy."
+  },
+  {
+    "index": 84,
+    "predicted_label": "envy",
+    "interpretation": "Wanting their role and wondering why it’s hard for self indicates envy."
+  },
+  {
+    "index": 85,
+    "predicted_label": "envy",
+    "interpretation": "Curiosity about ‘handed’ confidence and wanting it shows envy."
+  },
+  {
+    "index": 86,
+    "predicted_label": "envy",
+    "interpretation": "Wishing for a fraction of their luck is classic envy."
+  },
+  {
+    "index": 87,
+    "predicted_label": "envy",
+    "interpretation": "Feeling a pang from wanting what they have signals envy."
+  },
+  {
+    "index": 88,
+    "predicted_label": "envy",
+    "interpretation": "They glide through doors while you struggle, and it stings—envy."
+  },
+  {
+    "index": 89,
+    "predicted_label": "envy",
+    "interpretation": "Aching for the success seen in others captures envy."
+  },
+  {
+    "index": 90,
+    "predicted_label": "envy",
+    "interpretation": "Admiration mixed with longing for another’s confidence and ease."
+  },
+  {
+    "index": 91,
+    "predicted_label": "envy",
+    "interpretation": "Resentful comparison to people who seem to have life handed to them."
+  },
+  {
+    "index": 92,
+    "predicted_label": "envy",
+    "interpretation": "Feels others always get the ‘golden ticket’ while they wait, wishing for the same luck."
+  },
+  {
+    "index": 93,
+    "predicted_label": "envy",
+    "interpretation": "Wishing to ‘borrow their life’ reflects desire for what someone else has."
+  },
+  {
+    "index": 94,
+    "predicted_label": "envy",
+    "interpretation": "Pain at others’ wins being out of reach shows longing for their successes."
+  },
+  {
+    "index": 95,
+    "predicted_label": "envy",
+    "interpretation": "Admiring another’s effortless success and wishing for a fraction of it."
+  },
+  {
+    "index": 96,
+    "predicted_label": "envy",
+    "interpretation": "Curiosity and desire for someone else’s seemingly charmed experience."
+  },
+  {
+    "index": 97,
+    "predicted_label": "envy",
+    "interpretation": "Perceives the world favoring another, leaving the speaker wanting."
+  },
+  {
+    "index": 98,
+    "predicted_label": "envy",
+    "interpretation": "Noting someone is always ahead with luck and charm signals coveting their advantage."
+  },
+  {
+    "index": 99,
+    "predicted_label": "envy",
+    "interpretation": "Bittersweet comparison to another’s wins, wishing to be on their side of success."
+  }
+]
